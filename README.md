@@ -69,12 +69,9 @@ A selection of projects that represent the areas I enjoy building in. More exper
 | [**Bornomala SDK**](https://github.com/mahfuz0712/bornomalaSDK) | A development kit and CLI for building and packaging native applications for BornomalaOS. |
 | [**BornomalaScript**](https://github.com/mahfuz0712/BornomalaScript) | A beginner-friendly programming language designed around approachable, readable syntax. |
 | [**XMR Lab**](https://github.com/mahfuz0712/XMR-Lab) | An Android-based Debian/Linux security research environment and mobile workstation project. |
-| [**DeviceMod**](https://github.com/mahfuz0712/DeviceMod) | An Android device-modification guide with a Windows ADB/Fastboot companion. |
-| [**MUX Launcher**](https://github.com/mahfuz0712/MUXLauncher) | An Android launcher exploring a custom HUD-inspired interface and productivity features. |
-| [**MUX Center**](https://github.com/mahfuz0712/MUXCenter) | A custom Android notification and control-center experience. |
+| [**AirDrive**](https://github.com/mahfuz0712/AirDrive) | A personal cloud-drive platform for uploading, organizing, managing, and sharing files, with user accounts, folders, and real-time features. |
+| [**zApps Store**](https://github.com/mahfuz0712/zAppsStore) | An app marketplace for discovering and downloading apps and games, with developer publishing, app listings, ratings, and user reviews. |
 | [**Brixy Desktop**](https://github.com/mahfuz0712/brixyForDesktop) | A Windows desktop voice-assistant foundation with an offline wake-word listener. |
-| [**Mahfuz JS**](https://github.com/mahfuz0712/Mahfuz-JS) | A CLI-based starter toolkit for scaffolding JavaScript full-stack applications. |
-| [**Battery Health Checker**](https://github.com/mahfuz0712/Battery-Health-Checker) | A Python utility that analyses laptop battery health and generates visual reports. |
 
 ## Current Interests
 
